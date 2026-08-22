@@ -1,0 +1,35 @@
+
+class bankaccount{
+    String accountnumber;
+    double balance;
+    
+    void deposit(double amount){
+        balance=balance+amount;
+        System.out.println("amount deposited:"+amount);
+    }
+    void withdrawn(double amount){
+        if(amount>balance){
+            System.out.println("Insufficient funds");
+        } else{
+            balance=balance-amount;
+            System.out.println("amount withdrawn:"+amount);
+        }
+    }
+ void checkbalance(){
+    System.out.println("current balance:"+ balance);
+ 
+public class Main{
+	public static void main(String[] args) {
+	    bankaccount b1=new bankaccount();
+	    b1.accountnumber="123456";
+	    b1.balance=0;
+	    
+	    b1.deposit(5000);
+	    b1.withdrawn(2000);
+	    b1.checkbalance();
+	    b1.withdrawn(5000);
+	    b1.checkbalance();
+		
+	}
+}
+}
